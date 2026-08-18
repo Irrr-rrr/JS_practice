@@ -2,18 +2,17 @@
 <html>
 <head>
   <meta charset="utf-8">
-  <title>Кнопка с отпиской</title>
 </head>
 <body>
   <button id="myButton">Нажми меня</button>
-
+  <h1 id="message"></h1>
   <script>
     const button = document.getElementById('myButton');
     let handler;
 
     // Подписка
     handler = function(event) {
-      console.log('Hello');
+      document.getElementById("message").innerText = "Hello";
       button.removeEventListener('click', handler); // Отписываемся
     };
     button.addEventListener('click', handler);
